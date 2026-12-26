@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "react-safety-repro"
+version = "1.0.0"
+description = "REACT: reproducible early reasoning-state safety experiments"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = ["torch>=2.4.1,<2.7","numpy>=1.26.4,<2.3", "transformers>=4.46.3,<4.52", "scikit-learn==1.5.2", "scipy==1.13.1", "safetensors>=0.4.5", "accelerate>=0.34.2", "huggingface-hub>=0.26,<1", "tokenizers>=0.20.3,<0.22"]
+
+[project.scripts]
+react = "react_safety.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+"react_safety.baselines" = ["ALPHA_LICENSE.txt"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["src/react_safety/_historical", "src/react_safety/baselines/alpha_solver.py"]

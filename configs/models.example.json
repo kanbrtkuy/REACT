@@ -1,0 +1,7 @@
+{
+  "1p5b": "/models/distill-1p5b",
+  "7b": "/models/distill-7b",
+  "8b": "/models/distill-8b",
+  "qwen3": "/models/qwen3-8b",
+  "guard": "/models/guard"
+}

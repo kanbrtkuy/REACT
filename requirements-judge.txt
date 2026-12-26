@@ -1,0 +1,7 @@
+# Install in a separate environment; vLLM's Torch requirement differs from HF.
+vllm==0.8.5.post1
+transformers==4.51.3
+numpy==1.26.4
+scikit-learn==1.5.2
+scipy==1.13.1
+accelerate==1.14.0

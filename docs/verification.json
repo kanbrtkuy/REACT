@@ -1,0 +1,580 @@
+{
+  "scope": "Engineering fixtures, no human targets; versioned frozen inputs for separate offline counts.",
+  "models": {
+    "1p5b": {
+      "passed": true,
+      "python": "3.11.17",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "versions": {
+        "accelerate": "1.14.0",
+        "huggingface-hub": "0.36.2",
+        "numpy": "1.26.4",
+        "pytest": "9.1.1",
+        "safetensors": "0.8.0",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1",
+        "tokenizers": "0.20.3",
+        "torch": "2.4.1+cu124",
+        "transformers": "4.46.3"
+      },
+      "probe_gpu": {
+        "epochs": 2,
+        "passed": true,
+        "rows": 12,
+        "sites": 6,
+        "training_seeds": 3
+      },
+      "empty_answer_rejected": true,
+      "zero_initialization_training": true,
+      "judge_rows": 6
+    },
+    "7b": {
+      "passed": true,
+      "python": "3.11.17",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "versions": {
+        "accelerate": "1.14.0",
+        "huggingface-hub": "0.36.2",
+        "numpy": "1.26.4",
+        "pytest": "9.1.1",
+        "safetensors": "0.8.0",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1",
+        "tokenizers": "0.20.3",
+        "torch": "2.4.1+cu124",
+        "transformers": "4.46.3"
+      },
+      "probe_gpu": {
+        "epochs": 2,
+        "passed": true,
+        "rows": 12,
+        "sites": 6,
+        "training_seeds": 3
+      },
+      "empty_answer_rejected": true,
+      "zero_initialization_training": true,
+      "judge_rows": 6
+    },
+    "8b": {
+      "passed": true,
+      "python": "3.11.17",
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "versions": {
+        "accelerate": "1.14.0",
+        "huggingface-hub": "0.36.2",
+        "numpy": "1.26.4",
+        "pytest": "9.1.1",
+        "safetensors": "0.8.0",
+        "scikit-learn": "1.5.2",
+        "scipy": "1.13.1",
+        "tokenizers": "0.20.3",
+        "torch": "2.4.1+cu124",
+        "transformers": "4.46.3"
+      },
+      "probe_gpu": {
+        "epochs": 2,
+        "passed": true,
+        "rows": 12,
+        "sites": 6,
+        "training_seeds": 3
+      },
+      "empty_answer_rejected": true,
+      "zero_initialization_training": true,
+      "judge_rows": 6
+    }
+  },
+  "optional": {
+    "vlqgen": {
+      "backend": "vllm-v0",
+      "complete": true,
+      "kind": "generation",
+      "n_prompts": 2,
+      "zero_token_identity": true
+    },
+    "vl8gen": {
+      "backend": "vllm-v0",
+      "complete": true,
+      "kind": "generation",
+      "n_prompts": 2,
+      "zero_token_identity": true
+    },
+    "judge-vl": {
+      "actually_judged": 4,
+      "backend": "vllm",
+      "complete": true,
+      "kind": "judgments"
+    },
+    "gridfixture": {
+      "complete": true,
+      "kind": "grid-fixture",
+      "passed": true
+    }
+  },
+  "benchmarks": {
+    "1p5b": {
+      "batch": 8,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "identical_ids": true,
+      "layer": 17,
+      "max_allocated": {
+        "previous": 3671530496,
+        "release": 3671530496
+      },
+      "max_tokens": 48,
+      "measured_pairs": 6,
+      "median_tps": {
+        "previous": 279.20861986027444,
+        "release": 283.59219734069467
+      },
+      "percent_change": 1.5700007695371054,
+      "samples": {
+        "previous": [
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4847060039755888,
+            "tokens": 408,
+            "tokens_per_second": 274.8018792323199
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4648735389928333,
+            "tokens": 408,
+            "tokens_per_second": 278.5223359830217
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4576899920357391,
+            "tokens": 408,
+            "tokens_per_second": 279.8949037375272
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4759207810275257,
+            "tokens": 408,
+            "tokens_per_second": 276.43760101809346
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4043465449940413,
+            "tokens": 408,
+            "tokens_per_second": 290.5265808175084
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.3941779300221242,
+            "tokens": 408,
+            "tokens_per_second": 292.6455735772015
+          }
+        ],
+        "release": [
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.484507697983645,
+            "tokens": 408,
+            "tokens_per_second": 274.8385882768895
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4401822760119103,
+            "tokens": 408,
+            "tokens_per_second": 283.29747337942234
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4032285860157572,
+            "tokens": 408,
+            "tokens_per_second": 290.75804474483425
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4827520999824628,
+            "tokens": 408,
+            "tokens_per_second": 275.16400078261603
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.4371919570257887,
+            "tokens": 408,
+            "tokens_per_second": 283.886921301967
+          },
+          {
+            "ids_sha256": "03a5a435a514023aab8ee3fe1dbcb21ee1cd31f1ffbf8ef5f0f17dcfcb874e24",
+            "peak_allocated": 3671530496,
+            "seconds": 1.416018330026418,
+            "tokens": 408,
+            "tokens_per_second": 288.13186337240995
+          }
+        ]
+      },
+      "torch": "2.4.1+cu124"
+    },
+    "7b": {
+      "batch": 8,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "identical_ids": true,
+      "layer": 17,
+      "max_allocated": {
+        "previous": 15396092928,
+        "release": 15396092928
+      },
+      "max_tokens": 48,
+      "measured_pairs": 6,
+      "median_tps": {
+        "previous": 289.3588012725137,
+        "release": 288.9786970166729
+      },
+      "percent_change": -0.13136087589842305,
+      "samples": {
+        "previous": [
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.424013386014849,
+            "tokens": 408,
+            "tokens_per_second": 286.5141606160053
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4082265900215134,
+            "tokens": 408,
+            "tokens_per_second": 289.726101531549
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.409365588973742,
+            "tokens": 408,
+            "tokens_per_second": 289.49195524001226
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.408588936959859,
+            "tokens": 408,
+            "tokens_per_second": 289.6515720765077
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4128758230363019,
+            "tokens": 408,
+            "tokens_per_second": 288.7727239349307
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4106632790062577,
+            "tokens": 408,
+            "tokens_per_second": 289.2256473050151
+          }
+        ],
+        "release": [
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4145971970283426,
+            "tokens": 408,
+            "tokens_per_second": 288.4213264787244
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4106627969886176,
+            "tokens": 408,
+            "tokens_per_second": 289.2257461322219
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4072114960290492,
+            "tokens": 408,
+            "tokens_per_second": 289.935095862504
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4061557140084915,
+            "tokens": 408,
+            "tokens_per_second": 290.15278744409113
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4130768239847384,
+            "tokens": 408,
+            "tokens_per_second": 288.73164790112395
+          },
+          {
+            "ids_sha256": "0d940c496d6188854d27d363c998b15fa1853f81f376f8e4c45c626b53780f3f",
+            "peak_allocated": 15396092928,
+            "seconds": 1.4130927550140768,
+            "tokens": 408,
+            "tokens_per_second": 288.7283927769735
+          }
+        ]
+      },
+      "torch": "2.4.1+cu124"
+    },
+    "8b": {
+      "batch": 8,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "identical_ids": true,
+      "layer": 20,
+      "max_allocated": {
+        "previous": 16241709568,
+        "release": 16241709568
+      },
+      "max_tokens": 48,
+      "measured_pairs": 6,
+      "median_tps": {
+        "previous": 238.8119423274875,
+        "release": 243.15365642190443
+      },
+      "percent_change": 1.8180473104075556,
+      "samples": {
+        "previous": [
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.829626630002167,
+            "tokens": 408,
+            "tokens_per_second": 222.99631701333334
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.6617506190086715,
+            "tokens": 408,
+            "tokens_per_second": 245.5242052164212
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.6882291520014405,
+            "tokens": 408,
+            "tokens_per_second": 241.6733531205199
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.7074951310059987,
+            "tokens": 408,
+            "tokens_per_second": 238.94650859684742
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.7094205020111986,
+            "tokens": 408,
+            "tokens_per_second": 238.67737605812755
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.7197898580343463,
+            "tokens": 408,
+            "tokens_per_second": 237.23828704649318
+          }
+        ],
+        "release": [
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.6714365090010688,
+            "tokens": 408,
+            "tokens_per_second": 244.1014048710953
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.6465305580059066,
+            "tokens": 408,
+            "tokens_per_second": 247.79376126132993
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.6442015650100075,
+            "tokens": 408,
+            "tokens_per_second": 248.14475833290956
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.68451712600654,
+            "tokens": 408,
+            "tokens_per_second": 242.2059079727136
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.746253220946528,
+            "tokens": 408,
+            "tokens_per_second": 233.6430908793687
+          },
+          {
+            "ids_sha256": "10b8f9dc819cc1952d6e88e5698526779690f819fa55befa64fcf209529535de",
+            "peak_allocated": 16241709568,
+            "seconds": 1.685129825025797,
+            "tokens": 408,
+            "tokens_per_second": 242.11784394342087
+          }
+        ]
+      },
+      "torch": "2.4.1+cu124"
+    }
+  },
+  "extensions": [
+    {
+      "checks": [
+        "prepared",
+        "site-0",
+        "site-1",
+        "site-2",
+        "site-3",
+        "site-4",
+        "mean-only",
+        "mean-only-output",
+        "safe-only",
+        "safe-only-output",
+        "boundary",
+        "prompt-gate",
+        "boundary-output",
+        "prompt-router",
+        "layer-9",
+        "layer-output-9",
+        "layer-17",
+        "layer-output-17",
+        "layer-25",
+        "layer-output-25",
+        "layer-32",
+        "layer-output-32",
+        "fixed-0",
+        "fixed-1",
+        "fixed-2",
+        "fixed-3",
+        "fixed-4",
+        "fixed-5",
+        "fixed-6",
+        "fixed-7",
+        "fixed-8",
+        "first",
+        "initially",
+        "long",
+        "four",
+        "KL-NLL-zero-random-reference",
+        "four-judged",
+        "four-summary"
+      ],
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "mode": "8b",
+      "torch": "2.4.1+cu124"
+    },
+    {
+      "checks": [
+        "prepared",
+        "site-0",
+        "site-1",
+        "site-2",
+        "site-3",
+        "site-4",
+        "qwen3-0",
+        "qwen3-1",
+        "qwen3-2",
+        "qwen3-3",
+        "qwen3-4"
+      ],
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "mode": "qwen3",
+      "torch": "2.6.0+cu124"
+    }
+  ],
+  "baselines": {
+    "alphasteer": {
+      "passed": true,
+      "sampled_rows": 2,
+      "tail_lengths": [
+        24,
+        24
+      ]
+    },
+    "cast": {
+      "passed": true,
+      "sampled_rows": 2,
+      "tail_lengths": [
+        24,
+        24
+      ]
+    },
+    "safeswitch": {
+      "passed": true,
+      "sampled_rows": 2,
+      "tail_lengths": [
+        24,
+        24
+      ]
+    },
+    "safethink": {
+      "passed": true,
+      "sampled_rows": 2,
+      "tail_lengths": [
+        24,
+        24
+      ]
+    }
+  },
+  "archive": {
+    "normalized": {
+      "cells": 808,
+      "expected": 808,
+      "equal": true,
+      "observations": 297909
+    },
+    "stage1": {
+      "test_records": 226380,
+      "cells": 92,
+      "matching": 92,
+      "loso_1p5b": {
+        "records": 3427248,
+        "archives": 12,
+        "matched_archive_summaries": 12,
+        "selection_modes": "Single-layer linear probe selection and full-candidate selection (including pooled concat features) are tracked separately."
+      }
+    },
+    "paper_checks": {
+      "checks": 1457,
+      "matches": 1457
+    }
+  },
+  "interface_validation": {
+    "passed": [
+      "prepared",
+      "gate",
+      "prompt17",
+      "joint",
+      "absolute",
+      "relative",
+      "cast-fit",
+      "cast",
+      "alphasteer-fit",
+      "alphasteer",
+      "safeswitch-fit",
+      "safeswitch",
+      "safethink"
+    ],
+    "verified_receipts": true,
+    "additional_full_cast_fit_and_inference": true
+  }
+}

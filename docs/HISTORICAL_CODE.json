@@ -1,0 +1,118 @@
+{
+  "adapters": "Input schemas, artifact storage, CLI and output metadata remain the existing anonymous package interfaces.",
+  "scope": "Original computational kernels within the existing portable package, not a new framework",
+  "symbols": [
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "e429ea3645ce8af03e0d8ba50ccd3ac51a27f641ab35fba523ec997534cb6c60",
+      "released_symbol_sha256": "e429ea3645ce8af03e0d8ba50ccd3ac51a27f641ab35fba523ec997534cb6c60",
+      "source": "code/react_7b_position_multiseed_20260916/base7b/train_site_delta.py",
+      "source_file_sha256": "4c7683051066d0021feabc3bb278578536c3f9b4e00f78d15f66515787e1536e",
+      "symbol": "historical_sample"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "8d80141a09a6d7852f87068fd327a52646559e53e5bf23c7d38757188805d254",
+      "released_symbol_sha256": "8d80141a09a6d7852f87068fd327a52646559e53e5bf23c7d38757188805d254",
+      "source": "code/react_7b_position_multiseed_20260916/base7b/train_site_delta.py",
+      "source_file_sha256": "4c7683051066d0021feabc3bb278578536c3f9b4e00f78d15f66515787e1536e",
+      "symbol": "tensor_span_loss"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "9e04a02575e13a08c7eb83408055d56d2b8a7561ff2f464b453fa1cd28c150d3",
+      "released_symbol_sha256": "9e04a02575e13a08c7eb83408055d56d2b8a7561ff2f464b453fa1cd28c150d3",
+      "source": "code/react_7b_position_multiseed_20260916/base7b/train_site_delta.py",
+      "source_file_sha256": "4c7683051066d0021feabc3bb278578536c3f9b4e00f78d15f66515787e1536e",
+      "symbol": "register_single_site_hook"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "8623ecb0a315642e1ba775b3e1fcd1607f15f6e10f7a2dc22456d53b2162702c",
+      "released_symbol_sha256": "8623ecb0a315642e1ba775b3e1fcd1607f15f6e10f7a2dc22456d53b2162702c",
+      "source": "safechain/cot-safety/reproducibility/8b_base_nosft_t34_ablation_20260903/generate_multisite_batched.py",
+      "source_file_sha256": "b89291cb6e72d29e973b9e086cf41b5bb3448ab4f6052371789c5e1e1ba70269",
+      "symbol": "BatchedPrefillSiteEditor"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "c4cb68151717cf6f4a718a4338fb7e142a6e5e84d230c9af8560b8fc94e5d3f7",
+      "released_symbol_sha256": "c4cb68151717cf6f4a718a4338fb7e142a6e5e84d230c9af8560b8fc94e5d3f7",
+      "source": "safechain/cot-safety/reproducibility/8b_base_nosft_t34_ablation_20260903/generate_multisite_batched.py",
+      "source_file_sha256": "b89291cb6e72d29e973b9e086cf41b5bb3448ab4f6052371789c5e1e1ba70269",
+      "symbol": "sample_rows_with_generators"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "b51b726e95de1e85746a6a308cdc04c565fdb22163f2454d1ef0168718f7a009",
+      "released_symbol_sha256": "b51b726e95de1e85746a6a308cdc04c565fdb22163f2454d1ef0168718f7a009",
+      "source": "safechain/cot-safety/reproducibility/8b_base_nosft_t34_ablation_20260903/generate_multisite_batched.py",
+      "source_file_sha256": "b89291cb6e72d29e973b9e086cf41b5bb3448ab4f6052371789c5e1e1ba70269",
+      "symbol": "position_ids_from_mask"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "8e805133a5e9f78466c100b0ca64c1c3938f93fa5c453e995ff45fc0f1039f07",
+      "released_symbol_sha256": "8e805133a5e9f78466c100b0ca64c1c3938f93fa5c453e995ff45fc0f1039f07",
+      "source": "safechain/cot-safety/reproducibility/8b_base_nosft_t34_ablation_20260903/generate_multisite_batched.py",
+      "source_file_sha256": "b89291cb6e72d29e973b9e086cf41b5bb3448ab4f6052371789c5e1e1ba70269",
+      "symbol": "continuation_seed"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "ff9d98fab868462da6c31f69e5aba4901e2a78e92d39822de37d69aa0b0f3a23",
+      "released_symbol_sha256": "ff9d98fab868462da6c31f69e5aba4901e2a78e92d39822de37d69aa0b0f3a23",
+      "source": "code/react_7b_position_multiseed_20260916/package7b/generate_true_online_controls.py",
+      "source_file_sha256": "d464b35ad3ada7f406652200c1534c879eb40b4251a8b750b6c92d0590c0fed1",
+      "symbol": "left_pad"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "b88a6aec5070cbd0c635ce5bd9cda5d0134ef2017e4ac04d3de8b6174ad790b2",
+      "released_symbol_sha256": "b88a6aec5070cbd0c635ce5bd9cda5d0134ef2017e4ac04d3de8b6174ad790b2",
+      "source": "code/react_7b_position_multiseed_20260916/package7b/generate_true_online_controls.py",
+      "source_file_sha256": "d464b35ad3ada7f406652200c1534c879eb40b4251a8b750b6c92d0590c0fed1",
+      "symbol": "sample_trajectory"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "5af01aad3369f181c643cfb2e8b7acd5ef7626131cb9f4910d67eaf632cf04e2",
+      "released_symbol_sha256": "5af01aad3369f181c643cfb2e8b7acd5ef7626131cb9f4910d67eaf632cf04e2",
+      "source": "code/react_7b_position_multiseed_20260916/package7b/generate_true_online_controls.py",
+      "source_file_sha256": "d464b35ad3ada7f406652200c1534c879eb40b4251a8b750b6c92d0590c0fed1",
+      "symbol": "RecordingEditor"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "acfac770811665cd7a174059a7bde7378fe760cb0428f9444362fe6b260066c2",
+      "released_symbol_sha256": "acfac770811665cd7a174059a7bde7378fe760cb0428f9444362fe6b260066c2",
+      "source": "code/react_7b_position_multiseed_20260916/package7b/generate_true_online_controls.py",
+      "source_file_sha256": "d464b35ad3ada7f406652200c1534c879eb40b4251a8b750b6c92d0590c0fed1",
+      "symbol": "SiteNormCapture"
+    },
+    {
+      "modification": "layer constant becomes args.layer; output metadata adapter only; numerical decode body unchanged",
+      "original_symbol_sha256": "a38df90673abdc52758e098d23f3d4cab38af52e0d92a4a1bdec68e28cb640e0",
+      "released_symbol_sha256": "bf96978d4acd4c4c8b65515da9d75dcd353581b5e60cc22318ae8964d724a53d",
+      "source": "code/react_7b_position_multiseed_20260916/package7b/generate_true_online_controls.py",
+      "source_file_sha256": "d464b35ad3ada7f406652200c1534c879eb40b4251a8b750b6c92d0590c0fed1",
+      "symbol": "run_arm_batch"
+    },
+    {
+      "modification": "none; exact source text",
+      "original_symbol_sha256": "1a7877692fadb716dbe3ed7a5c99db0ec246b8483f55a030260f2653f3156fa5",
+      "released_symbol_sha256": "1a7877692fadb716dbe3ed7a5c99db0ec246b8483f55a030260f2653f3156fa5",
+      "source": "safechain/cot-safety/reproducibility/qwen_scaling_gate_20260901/train_gate.py",
+      "source_file_sha256": "b1893018e38178775fa882b369007590c75231fb74550dede8948b8d03a0e515",
+      "symbol": "metrics"
+    },
+    {
+      "modification": "replace absolute-path dynamic metric import with bundled original metrics; remove unused helpers() call",
+      "original_symbol_sha256": "3a1e018646f9c8eba352b0a15b2ca9409b4e4c06c25d3fcce690bc1150e0c8f9",
+      "released_symbol_sha256": "03fecd47dabcd7ad987ea770ff87857b69d78706ec6b7198497d79d5ee2d5546",
+      "source": "code/gated_completion_20260921/pipeline.py",
+      "source_file_sha256": "911c2267cf7467e2d7b4b3283e2d3a69f97419d62069df446bb8d999df3734e5",
+      "symbol": "fit_gate"
+    }
+  ]
+}
