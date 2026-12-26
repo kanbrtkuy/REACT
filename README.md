@@ -2,7 +2,7 @@
 
 **ICLR 2027** · Official implementation by Hanwen Zhang, Enyi Jiang, Ruike Zhu, Qinan Yu, and Sanmi Koyejo
 
-[Paper](https://arxiv.org/abs/2610.32113) · [PDF](https://arxiv.org/pdf/2610.32113) · [Vectors & gates](https://huggingface.co/kanbrtkuy/REACT-Steering-Vectors) · [Data & results](https://huggingface.co/datasets/kanbrtkuy/REACT-Data) · [Quick start](#quick-start) · [Experiment recipes](docs/RUN.md) · [Paper-to-code index](docs/PAPER.md) · [Citation](#citation)
+[Paper](https://arxiv.org/abs/2610.32113) · [PDF](https://arxiv.org/pdf/2610.32113) · [Vectors & gates](https://huggingface.co/kanbrtkuy/REACT-ICLR2027-Vectors) · [Data & results](https://huggingface.co/datasets/kanbrtkuy/REACT-ICLR2027-Data) · [Quick start](#quick-start) · [Experiment recipes](docs/RUN.md) · [Paper-to-code index](docs/PAPER.md) · [Citation](#citation)
 
 **When can a single edit change the course of a reasoning model's response?** REACT learns a safety direction from paired safe and unsafe trajectories. During generation, a separate gate reads the unedited hidden state at an early reasoning token. If the gate fires, REACT adds the direction once. The model then generates the rest of the reasoning and answer freely.
 
@@ -91,7 +91,7 @@ To compare throughput against a previous checkout, add `--baseline-src /path/to/
 
 ## Reproduce a paper experiment
 
-This repository contains the REACT source code and evaluation CLI. Exported FP32 steering vectors and gates are hosted in [REACT-Steering-Vectors](https://huggingface.co/kanbrtkuy/REACT-Steering-Vectors), and archived aggregate measurements and hashed split manifests are hosted in [REACT-Data](https://huggingface.co/datasets/kanbrtkuy/REACT-Data). Base model weights and raw benchmark prompt sets must be obtained from their upstream providers under their respective terms. The optional [snapshot downloader](scripts/download_model.py) fetches a repository ID at a pinned revision, and offline rubric analysis reads pre-scored records without making paid API requests.
+This repository contains the REACT source code and evaluation CLI. Exported FP32 steering vectors and gates are hosted in [REACT-ICLR2027-Vectors](https://huggingface.co/kanbrtkuy/REACT-ICLR2027-Vectors), and archived aggregate measurements and hashed split manifests are hosted in [REACT-ICLR2027-Data](https://huggingface.co/datasets/kanbrtkuy/REACT-ICLR2027-Data). Base model weights and raw benchmark prompt sets must be obtained from their upstream providers under their respective terms. The optional [snapshot downloader](scripts/download_model.py) fetches a repository ID at a pinned revision, and offline rubric analysis reads pre-scored records without making paid API requests.
 
 1. **Prepare inputs.** Follow the [JSONL schemas and split requirements](docs/DATA.md). The main recipe uses 170 same-prompt trajectory pairs for initialization, including 32 pairs for optimization. Gate fitting and development use 720 and 180 prompts respectively.
 2. **Train and evaluate.** Follow the [8B walkthrough](docs/RUN.md#train-route-generate-judge) to fit the direction and gate separately, generate paired outputs, judge them and summarize per seed. The reference setting is layer 20, site `t2` (third generated reasoning token), α = 1. Layers are one-based; token positions are zero-based. See [frozen presets](configs/paper.json) and [calibration rules](docs/PROTOCOL.md).
